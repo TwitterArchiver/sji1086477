@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934615181524615168",
+    "conversation_id": "2112793841128362064",
+    "created_at": "2026-10-21T06:31:20.000Z",
+    "display_text_range": [
+      0,
+      125
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T07:31:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112793841128362064"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2083656811111161856",
+          "start": 3,
+          "username": "clem090216"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112793841128362064",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 24
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112315056977555802",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @clem090216: 不要美化 OD，不要传播 OD，更不要把过量服药包装成勇敢、浪漫或者个性的象征。那些看似轻描淡写的行为，背后可能是难以挽回的身体损伤和生命危险。真正的勇敢不是拿自己的生命冒险，而是在痛苦中依然愿意为自己寻找活下去的办法"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934615181524615168",
+        "conversation_id": "2112793841128362064",
+        "created_at": "2026-10-21T06:31:20.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T07:31:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112793841128362064"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2083656811111161856",
+              "start": 3,
+              "username": "clem090216"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112793841128362064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112315056977555802",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @clem090216: 不要美化 OD，不要传播 OD，更不要把过量服药包装成勇敢、浪漫或者个性的象征。那些看似轻描淡写的行为，背后可能是难以挽回的身体损伤和生命危险。真正的勇敢不是拿自己的生命冒险，而是在痛苦中依然愿意为自己寻找活下去的办法"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2083656811111161856",
+        "conversation_id": "2112315056977555802",
+        "created_at": "2026-10-19T22:48:49.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T23:48:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112315056977555802"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112315056977555802",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 2692,
+          "like_count": 140,
+          "quote_count": 0,
+          "reply_count": 13,
+          "retweet_count": 24
+        },
+        "reply_settings": "everyone",
+        "text": "不要美化 OD，不要传播 OD，更不要把过量服药包装成勇敢、浪漫或者个性的象征。那些看似轻描淡写的行为，背后可能是难以挽回的身体损伤和生命危险。真正的勇敢不是拿自己的生命冒险，而是在痛苦中依然愿意为自己寻找活下去的办法"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T14:13:36.000Z",
+        "description": "祈川  / 07  / 女 /  碎碎念   /  这里是我发疯的唯一途径  / 不是健全人  / 退役oder / 反父权剥削 / 身体自主权 / 轻微键政 / 长期失眠焦虑 /  我很善良，欢迎互fo /❤️ 愿大家摆脱药物好好生活❤️",
+        "id": "1934615181524615168",
+        "is_identity_verified": false,
+        "location": "👁",
+        "most_recent_tweet_id": "2112793841128362064",
+        "name": "qwertyuiop",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934615181524615168/1757348974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041271972093661184/_tZ4Ye3M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 235,
+          "following_count": 162,
+          "like_count": 3276,
+          "listed_count": 1,
+          "media_count": 25,
+          "tweet_count": 1566
+        },
+        "url": "",
+        "username": "sji1086477",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-01T20:53:50.000Z",
+        "description": "一周目:@clem0216 / 同类互fo / 09 / 重抑中焦 / od重度依赖 / oder  / 准高三 / 查成分回fo / 没回fo请私 / msk还我1800fo大号 / 目标是成为两千fo的小v / 可以叫我小波奇 / 妹妹高三淡网中 / 反迷你，od，药娘(串子",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 4,
+                "username": "clem0216"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/clem02162",
+                "end": 23,
+                "expanded_url": "https://ngl.link/clem02162",
+                "start": 0,
+                "url": "https://t.co/5OhPTV5NAn"
+              }
+            ]
+          }
+        },
+        "id": "2083656811111161856",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112769688069693610",
+        "name": "波奇酱🍥(2.0寻回反迷你od药娘)",
+        "pinned_tweet_id": "2112459466083909890",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110191170949410816/prxwHgbm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 494,
+          "following_count": 496,
+          "like_count": 2108,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 304
+        },
+        "url": "https://t.co/5OhPTV5NAn",
+        "username": "clem090216",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

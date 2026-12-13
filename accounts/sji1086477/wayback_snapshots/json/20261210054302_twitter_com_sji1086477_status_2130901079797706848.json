@@ -1,0 +1,188 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934615181524615168",
+    "conversation_id": "2130682957694415272",
+    "created_at": "2026-12-10T05:43:02.000Z",
+    "display_text_range": [
+      12,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T06:43:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130901079797706848"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2124392826666668032",
+          "start": 0,
+          "username": "dianshier7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130901079797706848",
+    "in_reply_to_user_id": "2124392826666668032",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130682957694415272",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dianshier7 怎么开始吃阿片了😨"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2130682957694415272].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2130682957694415272",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2130682957694415272"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934615181524615168",
+        "conversation_id": "2130682957694415272",
+        "created_at": "2026-12-10T05:43:02.000Z",
+        "display_text_range": [
+          12,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T06:43:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130901079797706848"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2124392826666668032",
+              "start": 0,
+              "username": "dianshier7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130901079797706848",
+        "in_reply_to_user_id": "2124392826666668032",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130682957694415272",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dianshier7 怎么开始吃阿片了😨"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T14:13:36.000Z",
+        "description": "07  / 女 /  碎碎念   /  这里是我发疯的唯一途径  / 不是健全人  / 退役oder / 反父权剥削 / 身体自主权 / 轻微键政 / 长期失眠焦虑 /  我很善良，欢迎互fo （没有fo上请私我）/❤️ 愿大家摆脱药物好好生活❤️",
+        "id": "1934615181524615168",
+        "is_identity_verified": false,
+        "location": "👁",
+        "most_recent_tweet_id": "2130901079797706848",
+        "name": "qwertyuiop",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934615181524615168/1795268360",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116226256567975936/18uFicmp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 313,
+          "following_count": 197,
+          "like_count": 3647,
+          "listed_count": 1,
+          "media_count": 28,
+          "tweet_count": 1805
+        },
+        "url": "",
+        "username": "sji1086477",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-22T06:42:40.000Z",
+        "description": "好宝宝@YingZaisamadesu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 3,
+                "username": "YingZaisamadesu"
+              }
+            ]
+          }
+        },
+        "id": "2124392826666668032",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125615169816654002",
+        "name": "十二",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2124392826666668032/1795329797",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124393170993905664/v3-f535i_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 30,
+          "following_count": 32,
+          "like_count": 654,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 145
+        },
+        "url": "",
+        "username": "dianshier7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

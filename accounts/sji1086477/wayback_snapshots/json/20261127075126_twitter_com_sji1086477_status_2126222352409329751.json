@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934615181524615168",
+    "conversation_id": "2126222352409329751",
+    "created_at": "2026-11-27T07:51:26.000Z",
+    "display_text_range": [
+      0,
+      104
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T08:51:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126222352409329751"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Ksziqgg/status…",
+          "end": 128,
+          "expanded_url": "https://twitter.com/Ksziqgg/status/2126126657732006205",
+          "start": 105,
+          "url": "https://t.co/aXkEivMFZy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126222352409329751",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126126657732006205",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "沉浸在幻想里不需要任何成本和付出就能获得廉价的快乐，这种感觉上瘾以后会越来越脱离现实，自我逃避合理化，更极端的可能会想一直沉浸在梦境里最好一辈子不要醒来。如果无法意识到或者任由其发展下去会拖垮掉整个人的生命力 https://t.co/aXkEivMFZy"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934615181524615168",
+        "conversation_id": "2126222352409329751",
+        "created_at": "2026-11-27T07:51:26.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T08:51:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126222352409329751"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Ksziqgg/status…",
+              "end": 128,
+              "expanded_url": "https://twitter.com/Ksziqgg/status/2126126657732006205",
+              "start": 105,
+              "url": "https://t.co/aXkEivMFZy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126222352409329751",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126126657732006205",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "沉浸在幻想里不需要任何成本和付出就能获得廉价的快乐，这种感觉上瘾以后会越来越脱离现实，自我逃避合理化，更极端的可能会想一直沉浸在梦境里最好一辈子不要醒来。如果无法意识到或者任由其发展下去会拖垮掉整个人的生命力 https://t.co/aXkEivMFZy"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075827823449976833",
+        "conversation_id": "2126126657732006205",
+        "created_at": "2026-11-27T01:31:11.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T02:31:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126126657732006205"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126126657732006205",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 129,
+          "impression_count": 19797,
+          "like_count": 503,
+          "quote_count": 9,
+          "reply_count": 28,
+          "retweet_count": 69
+        },
+        "reply_settings": "everyone",
+        "text": "长期慢性压力造成的执行功能障碍和幻想沉溺，往往是许多人一再失败的重要根源"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T14:13:36.000Z",
+        "description": "07  / 女 /  碎碎念   /  这里是我发疯的唯一途径  / 不是健全人  / 退役oder / 反父权剥削 / 身体自主权 / 轻微键政 / 长期失眠焦虑 /  我很善良，欢迎互fo （没有fo上请私我）/❤️ 愿大家摆脱药物好好生活❤️",
+        "id": "1934615181524615168",
+        "is_identity_verified": false,
+        "location": "👁",
+        "most_recent_tweet_id": "2126222352409329751",
+        "name": "qwertyuiop",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934615181524615168/1795268360",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116226256567975936/18uFicmp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 311,
+          "following_count": 195,
+          "like_count": 3551,
+          "listed_count": 1,
+          "media_count": 27,
+          "tweet_count": 1761
+        },
+        "url": "",
+        "username": "sji1086477",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-11T06:22:09.000Z",
+        "description": "从现在开始100倍做多自己！\n06|ENTP|BTC合约|导子中学，骚喷大王\n将AI融入自己的一切，孙学、阳明心学、马斯克第一性原理、哲学、人性心理学，坚定的唯物唯心主义乐观主义！（薄肌打造中）\n聊政治拉黑 不爱国拉黑\n感谢X 感谢Elon musk",
+        "id": "2075827823449976833",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2126222139334484419",
+        "name": "懐玉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075827823449976833/1791019353",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102903405345951744/g5g4yer1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5066,
+          "following_count": 3284,
+          "like_count": 7560,
+          "listed_count": 10,
+          "media_count": 620,
+          "tweet_count": 11475
+        },
+        "url": "",
+        "username": "Ksziqgg",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

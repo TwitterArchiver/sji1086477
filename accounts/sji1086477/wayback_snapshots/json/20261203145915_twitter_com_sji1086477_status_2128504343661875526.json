@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128423515221372929"
+      ],
+      "media_source_tweet_id": [
+        "2128423521961574568"
+      ]
+    },
+    "author_id": "1934615181524615168",
+    "conversation_id": "2128504343661875526",
+    "created_at": "2026-12-03T14:59:15.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T15:59:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128504343661875526"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1971234326785425417",
+          "start": 3,
+          "username": "manbuzaisenlin"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JpSI7W7NuY",
+          "end": 57,
+          "expanded_url": "https://x.com/manbuzaisenlin/status/2128423521961574568/photo/1",
+          "media_key": "3_2128423515221372929",
+          "start": 34,
+          "url": "https://t.co/JpSI7W7NuY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128504343661875526",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128423515221372929"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128423521961574568",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @manbuzaisenlin: 不想自杀的人是不会玩阿片的 https://t.co/JpSI7W7NuY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1583,
+        "media_key": "3_2128423515221372929",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYmt6QRbsAERezD.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128423515221372929"
+          ],
+          "media_source_tweet_id": [
+            "2128423521961574568"
+          ]
+        },
+        "author_id": "1934615181524615168",
+        "conversation_id": "2128504343661875526",
+        "created_at": "2026-12-03T14:59:15.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T15:59:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128504343661875526"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1971234326785425417",
+              "start": 3,
+              "username": "manbuzaisenlin"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JpSI7W7NuY",
+              "end": 57,
+              "expanded_url": "https://x.com/manbuzaisenlin/status/2128423521961574568/photo/1",
+              "media_key": "3_2128423515221372929",
+              "start": 34,
+              "url": "https://t.co/JpSI7W7NuY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128504343661875526",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128423515221372929"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128423521961574568",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @manbuzaisenlin: 不想自杀的人是不会玩阿片的 https://t.co/JpSI7W7NuY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128423515221372929"
+          ]
+        },
+        "author_id": "1971234326785425417",
+        "conversation_id": "2128423521961574568",
+        "created_at": "2026-12-03T09:38:06.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T10:38:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128423521961574568"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JpSI7W7NuY",
+              "end": 37,
+              "expanded_url": "https://x.com/manbuzaisenlin/status/2128423521961574568/photo/1",
+              "media_key": "3_2128423515221372929",
+              "start": 14,
+              "url": "https://t.co/JpSI7W7NuY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128423521961574568",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128423515221372929"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1023,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "不想自杀的人是不会玩阿片的 https://t.co/JpSI7W7NuY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T14:13:36.000Z",
+        "description": "07  / 女 /  碎碎念   /  这里是我发疯的唯一途径  / 不是健全人  / 退役oder / 反父权剥削 / 身体自主权 / 轻微键政 / 长期失眠焦虑 /  我很善良，欢迎互fo （没有fo上请私我）/❤️ 愿大家摆脱药物好好生活❤️",
+        "id": "1934615181524615168",
+        "is_identity_verified": false,
+        "location": "👁",
+        "most_recent_tweet_id": "2128504343661875526",
+        "name": "qwertyuiop",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934615181524615168/1795268360",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116226256567975936/18uFicmp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 308,
+          "following_count": 194,
+          "like_count": 3602,
+          "listed_count": 1,
+          "media_count": 28,
+          "tweet_count": 1788
+        },
+        "url": "",
+        "username": "sji1086477",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-25T15:24:35.000Z",
+        "description": "湘西赴尸术第十五代传人，唢呐二级，专业追魂曲演奏师，纸钱批发一手货源，专业哭丧团队，坟头草专人代清理，寿衣定制，骨灰盒专卖，白事殡葬一条龙服务",
+        "id": "1971234326785425417",
+        "is_identity_verified": false,
+        "location": "🪦",
+        "most_recent_tweet_id": "2128493079003005257",
+        "name": "乱2.0",
+        "pinned_tweet_id": "2124916946630283572",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1971234326785425417/1759535646",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118126345712701440/4RonEp2n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 269,
+          "following_count": 119,
+          "like_count": 1932,
+          "listed_count": 1,
+          "media_count": 69,
+          "tweet_count": 742
+        },
+        "url": "",
+        "username": "manbuzaisenlin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

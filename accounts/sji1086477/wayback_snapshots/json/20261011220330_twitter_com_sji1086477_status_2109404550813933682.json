@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934615181524615168",
+    "conversation_id": "2109404550813933682",
+    "created_at": "2026-10-11T22:03:30.000Z",
+    "display_text_range": [
+      0,
+      123
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T23:03:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109404550813933682"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2060786188680884224",
+          "start": 3,
+          "username": "methYLphENdA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109404550813933682",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109249627631571208",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @methYLphENdA: 对，等明白之后再想戒就发现你的生活只剩下od了，你的爱好，消费，消遣，生活习惯不断地被药物挤占，侵蚀；其实在刚o了几次的时候戒是最简单的，但一旦接受了以od作为逃避痛苦，消遣娱乐的工具，就基本上走上了不归路。…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934615181524615168",
+        "conversation_id": "2109404550813933682",
+        "created_at": "2026-10-11T22:03:30.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T23:03:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109404550813933682"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2060786188680884224",
+              "start": 3,
+              "username": "methYLphENdA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109404550813933682",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109249627631571208",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @methYLphENdA: 对，等明白之后再想戒就发现你的生活只剩下od了，你的爱好，消费，消遣，生活习惯不断地被药物挤占，侵蚀；其实在刚o了几次的时候戒是最简单的，但一旦接受了以od作为逃避痛苦，消遣娱乐的工具，就基本上走上了不归路。…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060786188680884224",
+        "conversation_id": "2109249627631571208",
+        "created_at": "2026-10-11T11:47:53.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T12:47:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109249627631571208"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/d9nmttt/status…",
+              "end": 128,
+              "expanded_url": "https://twitter.com/d9nmttt/status/2109228717159678330",
+              "start": 105,
+              "url": "https://t.co/VBRPubnS69"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109249627631571208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "对，等明白之后再想戒就发现你的生活只剩下od了，你的爱好，消费，消遣，生活习惯不断地被药物挤占，侵蚀；其实在刚o了几次的时候戒是最简单的，但一旦接受了以od作为逃避痛苦，消遣娱乐的工具，就基本上走上了不归路。\n圈子也是同理，想戒o但还在混药圈，就只能是戒了再o，戒了再o，圈子对人潜移默化的影响甚至可能比药物更甚\n我说的可能有点武断，因为是在阿片戒断时想出来的TT"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1406,
+          "like_count": 19,
+          "quote_count": 4,
+          "reply_count": 2,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109228717159678330",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "对，等明白之后再想戒就发现你的生活只剩下od了，你的爱好，消费，消遣，生活习惯不断地被药物挤占，侵蚀；其实在刚o了几次的时候戒是最简单的，但一旦接受了以od作为逃避痛苦，消遣娱乐的工具，就基本上走上了不归路。 https://t.co/VBRPubnS69"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T14:13:36.000Z",
+        "description": "祈川  / 07  / 女 /  碎碎念   /  这里是我发疯的唯一途径  / 不是健全人  / 退役oder / 反父权剥削 / 身体自主权 / 轻微键政 / 长期失眠焦虑 /  我很善良，欢迎互fo /❤️ 愿大家摆脱药物好好生活❤️",
+        "id": "1934615181524615168",
+        "is_identity_verified": false,
+        "location": "👁",
+        "most_recent_tweet_id": "2109404550813933682",
+        "name": "qwertyuiop",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934615181524615168/1757348974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041271972093661184/_tZ4Ye3M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 231,
+          "following_count": 157,
+          "like_count": 3214,
+          "listed_count": 1,
+          "media_count": 24,
+          "tweet_count": 1521
+        },
+        "url": "",
+        "username": "sji1086477",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T18:17:25.000Z",
+        "description": "",
+        "id": "2060786188680884224",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2109323696028660218",
+        "name": "EAK 巨能充",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060786188680884224/1781835718",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060788975284219904/3_DL8hOn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 86,
+          "following_count": 299,
+          "like_count": 8866,
+          "listed_count": 0,
+          "media_count": 44,
+          "tweet_count": 445
+        },
+        "url": "",
+        "username": "methYLphENdA",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

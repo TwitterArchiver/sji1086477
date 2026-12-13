@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934615181524615168",
+    "conversation_id": "2113677542552989909",
+    "created_at": "2026-10-23T17:47:48.000Z",
+    "display_text_range": [
+      11,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T18:47:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113688857132605503"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1744347762047803392",
+          "start": 0,
+          "username": "YouKiARiA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113688857132605503",
+    "in_reply_to_user_id": "1744347762047803392",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113688276154409448",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YouKiARiA 慢慢的用来疏解情绪的东西变成了一种消遣和习惯"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934615181524615168",
+        "conversation_id": "2113677542552989909",
+        "created_at": "2026-10-23T17:47:48.000Z",
+        "display_text_range": [
+          11,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T18:47:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113688857132605503"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1744347762047803392",
+              "start": 0,
+              "username": "YouKiARiA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113688857132605503",
+        "in_reply_to_user_id": "1744347762047803392",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113688276154409448",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YouKiARiA 慢慢的用来疏解情绪的东西变成了一种消遣和习惯"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1744347762047803392",
+        "conversation_id": "2113677542552989909",
+        "created_at": "2026-10-23T17:45:30.000Z",
+        "display_text_range": [
+          12,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T18:45:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113688276154409448"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1934615181524615168",
+              "start": 0,
+              "username": "sji1086477"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113688276154409448",
+        "in_reply_to_user_id": "1934615181524615168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113677542552989909",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sji1086477 只需要一段不怎么样的生活……从来不喝的人就变成了桌上摆着一堆罐子的家伙"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T14:13:36.000Z",
+        "description": "祈川  / 07  / 女 /  碎碎念   /  这里是我发疯的唯一途径  / 不是健全人  / 退役oder / 反父权剥削 / 身体自主权 / 轻微键政 / 长期失眠焦虑 /  我很善良，欢迎互fo （没有fo上请私我）/❤️ 愿大家摆脱药物好好生活❤️",
+        "id": "1934615181524615168",
+        "is_identity_verified": false,
+        "location": "👁",
+        "most_recent_tweet_id": "2113688857132605503",
+        "name": "qwertyuiop",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934615181524615168/1757348974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041271972093661184/_tZ4Ye3M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 236,
+          "following_count": 170,
+          "like_count": 3290,
+          "listed_count": 1,
+          "media_count": 25,
+          "tweet_count": 1576
+        },
+        "url": "",
+        "username": "sji1086477",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-08T13:18:21.000Z",
+        "description": "我们下个世纪再相爱 cos搭子/对象/饲主募集中（疑似）\n04 业余coser dm开放 / 请直接返图\n提问箱 https://t.co/fSpH1lMLGV\n逃生仓 @YuuKiARiAefp4",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 99,
+                "start": 85,
+                "username": "YuuKiARiAefp4"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/youkiaria",
+                "end": 80,
+                "expanded_url": "http://ngl.link/youkiaria",
+                "start": 57,
+                "url": "https://t.co/fSpH1lMLGV"
+              }
+            ]
+          }
+        },
+        "id": "1744347762047803392",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113688276154409448",
+        "name": "山间风",
+        "pinned_tweet_id": "2107784138832892085",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1744347762047803392/1788400272",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110345115931701249/PBTy-x8F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 970,
+          "following_count": 598,
+          "like_count": 6439,
+          "listed_count": 5,
+          "media_count": 87,
+          "tweet_count": 2353
+        },
+        "url": "",
+        "username": "YouKiARiA",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

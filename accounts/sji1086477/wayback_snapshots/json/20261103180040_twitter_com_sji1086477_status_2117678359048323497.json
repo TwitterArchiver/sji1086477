@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934615181524615168",
+    "conversation_id": "2117631469283954691",
+    "created_at": "2026-11-03T18:00:40.000Z",
+    "display_text_range": [
+      13,
+      109
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T19:00:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117678359048323497"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2063684562862190592",
+          "start": 0,
+          "username": "yangtao0111"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117678359048323497",
+    "in_reply_to_user_id": "2063684562862190592",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117676719037632999",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yangtao0111 一切都是有原因的吧，有时也许是病理性，但总有人拿病理性当借口忽略给自己造成痛苦。她好起来以后你开心是很正常的恋人的心情，但是也不要为了转变别人的情绪而忽略了自己的感受 索取和付出双方都应该平衡"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934615181524615168",
+        "conversation_id": "2117631469283954691",
+        "created_at": "2026-11-03T18:00:40.000Z",
+        "display_text_range": [
+          13,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T19:00:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117678359048323497"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2063684562862190592",
+              "start": 0,
+              "username": "yangtao0111"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117678359048323497",
+        "in_reply_to_user_id": "2063684562862190592",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117676719037632999",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yangtao0111 一切都是有原因的吧，有时也许是病理性，但总有人拿病理性当借口忽略给自己造成痛苦。她好起来以后你开心是很正常的恋人的心情，但是也不要为了转变别人的情绪而忽略了自己的感受 索取和付出双方都应该平衡"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2063684562862190592",
+        "conversation_id": "2117631469283954691",
+        "created_at": "2026-11-03T17:54:09.000Z",
+        "display_text_range": [
+          12,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T18:54:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117676719037632999"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1934615181524615168",
+              "start": 0,
+              "username": "sji1086477"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117676719037632999",
+        "in_reply_to_user_id": "1934615181524615168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117675069346545976",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sji1086477 其实我觉得曾经时互相的了解已经做得很好了，我觉得也不会再有其他人比我了解她了。感觉确确实实是缘分，但是同样也确确实实有着远于正常人的困难。\n我觉得曾经的我们都有很多缺点，但是我们一起包容很多啊。虽说我难受的很，但是总能想到她能好起来我就很开心，换了环境真的会不一样的（我也确实"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T14:13:36.000Z",
+        "description": "祈川  / 07  / 女 /  碎碎念   /  这里是我发疯的唯一途径  / 不是健全人  / 退役oder / 反父权剥削 / 身体自主权 / 轻微键政 / 长期失眠焦虑 /  我很善良，欢迎互fo （没有fo上请私我）/❤️ 愿大家摆脱药物好好生活❤️",
+        "id": "1934615181524615168",
+        "is_identity_verified": false,
+        "location": "👁",
+        "most_recent_tweet_id": "2117678359048323497",
+        "name": "qwertyuiop",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934615181524615168/1757348974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116226256567975936/18uFicmp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 257,
+          "following_count": 178,
+          "like_count": 3393,
+          "listed_count": 1,
+          "media_count": 26,
+          "tweet_count": 1635
+        },
+        "url": "",
+        "username": "sji1086477",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-07T18:10:56.000Z",
+        "description": "我可能是一只病态扭曲的“正常人”\n男♂\n我只是一个可恨的逃避者，不喜欢介绍\n  \n         @yangtao1729                                                                 \n\n 永远的@XiShangguan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 62,
+                "start": 50,
+                "username": "yangtao1729"
+              },
+              {
+                "end": 145,
+                "start": 133,
+                "username": "XiShangguan"
+              }
+            ]
+          }
+        },
+        "id": "2063684562862190592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117678318619337008",
+        "name": "我与孤独常相伴",
+        "pinned_tweet_id": "2117408361251832142",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2063684562862190592/1780856531",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063686350088683520/S0ROY3nC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28,
+          "following_count": 79,
+          "like_count": 1393,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 850
+        },
+        "url": "",
+        "username": "yangtao0111",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

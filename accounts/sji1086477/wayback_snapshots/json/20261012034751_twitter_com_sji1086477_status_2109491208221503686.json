@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934615181524615168",
+    "conversation_id": "2109491208221503686",
+    "created_at": "2026-10-12T03:47:51.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T04:47:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109491208221503686"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1841709327792644096",
+          "start": 3,
+          "username": "shuyuswims"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109491208221503686",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109462614082498980",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shuyuswims: 我受不了了 我将声嘶力竭地狂嚎：\n傻逼中国大学！！！老子草你爹草你妈！！！！！😱😱😱😱😱😱😱😱😱😱😡😡😡🤬🤬🤬🤬🤬🤬🤬🤬"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934615181524615168",
+        "conversation_id": "2109491208221503686",
+        "created_at": "2026-10-12T03:47:51.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T04:47:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109491208221503686"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1841709327792644096",
+              "start": 3,
+              "username": "shuyuswims"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109491208221503686",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109462614082498980",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shuyuswims: 我受不了了 我将声嘶力竭地狂嚎：\n傻逼中国大学！！！老子草你爹草你妈！！！！！😱😱😱😱😱😱😱😱😱😱😡😡😡🤬🤬🤬🤬🤬🤬🤬🤬"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1841709327792644096",
+        "conversation_id": "2109462614082498980",
+        "created_at": "2026-10-12T01:54:13.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T02:54:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109462614082498980"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109462614082498980",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 288,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我受不了了 我将声嘶力竭地狂嚎：\n傻逼中国大学！！！老子草你爹草你妈！！！！！😱😱😱😱😱😱😱😱😱😱😡😡😡🤬🤬🤬🤬🤬🤬🤬🤬"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T14:13:36.000Z",
+        "description": "祈川  / 07  / 女 /  碎碎念   /  这里是我发疯的唯一途径  / 不是健全人  / 退役oder / 反父权剥削 / 身体自主权 / 轻微键政 / 长期失眠焦虑 /  我很善良，欢迎互fo /❤️ 愿大家摆脱药物好好生活❤️",
+        "id": "1934615181524615168",
+        "is_identity_verified": false,
+        "location": "👁",
+        "most_recent_tweet_id": "2109491208221503686",
+        "name": "qwertyuiop",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934615181524615168/1757348974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041271972093661184/_tZ4Ye3M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 232,
+          "following_count": 158,
+          "like_count": 3225,
+          "listed_count": 1,
+          "media_count": 24,
+          "tweet_count": 1537
+        },
+        "url": "",
+        "username": "sji1086477",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-03T05:18:27.000Z",
+        "description": "07/intp/你难道就不能一手抓学医，一手抓雅思，一手抓 AI，一手抓投资，一手抓薄肌，一手抓创作吗？",
+        "id": "1841709327792644096",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109462614082498980",
+        "name": "岩井莲",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2022669269797048320/F3jLK5pJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 321,
+          "following_count": 521,
+          "like_count": 10451,
+          "listed_count": 0,
+          "media_count": 44,
+          "tweet_count": 1523
+        },
+        "url": "",
+        "username": "shuyuswims",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

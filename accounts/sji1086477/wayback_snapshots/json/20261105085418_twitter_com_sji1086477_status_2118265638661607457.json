@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934615181524615168",
+    "conversation_id": "2118256414464344324",
+    "created_at": "2026-11-05T08:54:18.000Z",
+    "display_text_range": [
+      15,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T09:54:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118265638661607457"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1725476761217978368",
+          "start": 0,
+          "username": "lifejustingan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118265638661607457",
+    "in_reply_to_user_id": "1725476761217978368",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118261822096908415",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lifejustingan 对的。但是这种警觉很短暂，除非身边一直有东西让人处于警觉之中"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934615181524615168",
+        "conversation_id": "2118256414464344324",
+        "created_at": "2026-11-05T08:54:18.000Z",
+        "display_text_range": [
+          15,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T09:54:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118265638661607457"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1725476761217978368",
+              "start": 0,
+              "username": "lifejustingan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118265638661607457",
+        "in_reply_to_user_id": "1725476761217978368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118261822096908415",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lifejustingan 对的。但是这种警觉很短暂，除非身边一直有东西让人处于警觉之中"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1725476761217978368",
+        "conversation_id": "2118256414464344324",
+        "created_at": "2026-11-05T08:39:08.000Z",
+        "display_text_range": [
+          12,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T09:39:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118261822096908415"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1934615181524615168",
+              "start": 0,
+              "username": "sji1086477"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118261822096908415",
+        "in_reply_to_user_id": "1934615181524615168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118256414464344324",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sji1086477 我觉得无形的压力来源于人类的警觉，比如你会刷到社会新闻，听到大环境种种事情虽然跟你没有任何关系，但是你会去共鸣从而产生压力"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T14:13:36.000Z",
+        "description": "祈川  / 07  / 女 /  碎碎念   /  这里是我发疯的唯一途径  / 不是健全人  / 退役oder / 反父权剥削 / 身体自主权 / 轻微键政 / 长期失眠焦虑 /  我很善良，欢迎互fo （没有fo上请私我）/❤️ 愿大家摆脱药物好好生活❤️",
+        "id": "1934615181524615168",
+        "is_identity_verified": false,
+        "location": "👁",
+        "most_recent_tweet_id": "2118265638661607457",
+        "name": "qwertyuiop",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934615181524615168/1757348974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116226256567975936/18uFicmp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 256,
+          "following_count": 177,
+          "like_count": 3408,
+          "listed_count": 1,
+          "media_count": 26,
+          "tweet_count": 1657
+        },
+        "url": "",
+        "username": "sji1086477",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-17T11:31:49.000Z",
+        "description": "爱好历史/长线投资/健身/steam游戏",
+        "id": "1725476761217978368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118261822096908415",
+        "name": "MoneyFin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1725476761217978368/1749115435",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117796082566746112/L-Aee2dd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 108,
+          "following_count": 15,
+          "like_count": 1621,
+          "listed_count": 1,
+          "media_count": 194,
+          "tweet_count": 446
+        },
+        "url": "",
+        "username": "lifejustingan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

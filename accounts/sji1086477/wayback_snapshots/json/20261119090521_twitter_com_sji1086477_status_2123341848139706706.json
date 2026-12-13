@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934615181524615168",
+    "conversation_id": "2123328041527181744",
+    "created_at": "2026-11-19T09:05:21.000Z",
+    "display_text_range": [
+      16,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T10:05:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123341848139706706"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2119089411485048833",
+          "start": 0,
+          "username": "LynnYvonne_233"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123341848139706706",
+    "in_reply_to_user_id": "2119089411485048833",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123328041527181744",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LynnYvonne_233 拿个备用机吧🤔"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123328031385378816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXeTmDxa4AAOKRF.jpg",
+        "width": 841
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123328031414718464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXeTmD4akAATVvR.jpg",
+        "width": 823
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934615181524615168",
+        "conversation_id": "2123328041527181744",
+        "created_at": "2026-11-19T09:05:21.000Z",
+        "display_text_range": [
+          16,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T10:05:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123341848139706706"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2119089411485048833",
+              "start": 0,
+              "username": "LynnYvonne_233"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123341848139706706",
+        "in_reply_to_user_id": "2119089411485048833",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123328041527181744",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LynnYvonne_233 拿个备用机吧🤔"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123328031385378816",
+            "3_2123328031414718464"
+          ]
+        },
+        "author_id": "2119089411485048833",
+        "conversation_id": "2123328041527181744",
+        "created_at": "2026-11-19T08:10:29.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T09:10:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123328041527181744"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/trYAHhlQfT",
+              "end": 38,
+              "expanded_url": "https://x.com/LynnYvonne_233/status/2123328041527181744/photo/1",
+              "media_key": "3_2123328031385378816",
+              "start": 15,
+              "url": "https://t.co/trYAHhlQfT"
+            },
+            {
+              "display_url": "pic.x.com/trYAHhlQfT",
+              "end": 38,
+              "expanded_url": "https://x.com/LynnYvonne_233/status/2123328041527181744/photo/2",
+              "media_key": "3_2123328031414718464",
+              "start": 15,
+              "url": "https://t.co/trYAHhlQfT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123328041527181744",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123328031385378816"
+          },
+          {
+            "media_key": "3_2123328031414718464"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 373,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "怎么办…\n求助，对面是咱母亲 https://t.co/trYAHhlQfT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T14:13:36.000Z",
+        "description": "07  / 女 /  碎碎念   /  这里是我发疯的唯一途径  / 不是健全人  / 退役oder / 反父权剥削 / 身体自主权 / 轻微键政 / 长期失眠焦虑 /  我很善良，欢迎互fo （没有fo上请私我）/❤️ 愿大家摆脱药物好好生活❤️",
+        "id": "1934615181524615168",
+        "is_identity_verified": false,
+        "location": "👁",
+        "most_recent_tweet_id": "2123341848139706706",
+        "name": "qwertyuiop",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934615181524615168/1757348974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116226256567975936/18uFicmp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 265,
+          "following_count": 190,
+          "like_count": 3552,
+          "listed_count": 1,
+          "media_count": 27,
+          "tweet_count": 1728
+        },
+        "url": "",
+        "username": "sji1086477",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-07T15:29:49.000Z",
+        "description": "你好呀",
+        "id": "2119089411485048833",
+        "is_identity_verified": false,
+        "location": "(つ´ω`)つ",
+        "most_recent_tweet_id": "2123337164746534984",
+        "name": "🏳️‍⚧️万令仪🍥",
+        "pinned_tweet_id": "2122321816605880802",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119089411485048833/1794128009",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119347174077280256/RlG7SpOL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 397,
+          "following_count": 336,
+          "like_count": 90,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 125
+        },
+        "url": "",
+        "username": "LynnYvonne_233",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

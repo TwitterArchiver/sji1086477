@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934615181524615168",
+    "conversation_id": "2124090560969687480",
+    "created_at": "2026-11-21T12:31:19.000Z",
+    "display_text_range": [
+      17,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T13:31:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124118458367697000"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2038683948985810944",
+          "start": 0,
+          "username": "ln6943369764820"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124118458367697000",
+    "in_reply_to_user_id": "2038683948985810944",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124104868763980245",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ln6943369764820 凉麻婆豆腐特别好吃🤤"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934615181524615168",
+        "conversation_id": "2124090560969687480",
+        "created_at": "2026-11-21T12:31:19.000Z",
+        "display_text_range": [
+          17,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T13:31:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124118458367697000"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2038683948985810944",
+              "start": 0,
+              "username": "ln6943369764820"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124118458367697000",
+        "in_reply_to_user_id": "2038683948985810944",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124104868763980245",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ln6943369764820 凉麻婆豆腐特别好吃🤤"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2038683948985810944",
+        "conversation_id": "2124090560969687480",
+        "created_at": "2026-11-21T11:37:19.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:37:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124104868763980245"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1934615181524615168",
+              "start": 0,
+              "username": "sji1086477"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124104868763980245",
+        "in_reply_to_user_id": "1934615181524615168",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124090560969687480",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sji1086477 解锁新吃法😋"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T14:13:36.000Z",
+        "description": "07  / 女 /  碎碎念   /  这里是我发疯的唯一途径  / 不是健全人  / 退役oder / 反父权剥削 / 身体自主权 / 轻微键政 / 长期失眠焦虑 /  我很善良，欢迎互fo （没有fo上请私我）/❤️ 愿大家摆脱药物好好生活❤️",
+        "id": "1934615181524615168",
+        "is_identity_verified": false,
+        "location": "👁",
+        "most_recent_tweet_id": "2124118458367697000",
+        "name": "qwertyuiop",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934615181524615168/1757348974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116226256567975936/18uFicmp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 305,
+          "following_count": 195,
+          "like_count": 3576,
+          "listed_count": 1,
+          "media_count": 27,
+          "tweet_count": 1740
+        },
+        "url": "",
+        "username": "sji1086477",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-30T18:25:37.000Z",
+        "description": "＝小泛/小渊❤️社畜。推止于推。有对象。可爱女孩子找我私信互fo呀，男生查成分回fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/omajubuxo01/gas",
+                "end": 23,
+                "expanded_url": "https://ngl.link/omajubuxo01/gas",
+                "start": 0,
+                "url": "https://t.co/gbKoQ6j4eu"
+              }
+            ]
+          }
+        },
+        "id": "2038683948985810944",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124108271757988306",
+        "name": "泛滥",
+        "pinned_tweet_id": "2120130944678138031",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2038683948985810944/1774930465",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102752071468679168/QVnAwMDp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 185,
+          "following_count": 54,
+          "like_count": 2820,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 1001
+        },
+        "url": "https://t.co/gbKoQ6j4eu",
+        "username": "ln6943369764820",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934615181524615168",
+    "conversation_id": "2126420121568854302",
+    "created_at": "2026-11-28T07:23:53.000Z",
+    "display_text_range": [
+      11,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T08:23:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126577805194338712"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2087450430649544704",
+          "start": 0,
+          "username": "isouko125"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126577805194338712",
+    "in_reply_to_user_id": "2087450430649544704",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126420121568854302",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@isouko125 可能因为友谊没有滤镜，没有让人上瘾的激素波动"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934615181524615168",
+        "conversation_id": "2126420121568854302",
+        "created_at": "2026-11-28T07:23:53.000Z",
+        "display_text_range": [
+          11,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T08:23:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126577805194338712"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2087450430649544704",
+              "start": 0,
+              "username": "isouko125"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126577805194338712",
+        "in_reply_to_user_id": "2087450430649544704",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126420121568854302",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@isouko125 可能因为友谊没有滤镜，没有让人上瘾的激素波动"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2087450430649544704",
+        "conversation_id": "2126420121568854302",
+        "created_at": "2026-11-27T20:57:18.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T21:57:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126420121568854302"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126420121568854302",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2327,
+          "like_count": 85,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "女孩之间的友谊真的太奇怪了 我眼睁睁看着你可以原谅一个男人100次 但到了我们这里 只是遇到一点小事 突然之间我们就再也不能说话了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T14:13:36.000Z",
+        "description": "07  / 女 /  碎碎念   /  这里是我发疯的唯一途径  / 不是健全人  / 退役oder / 反父权剥削 / 身体自主权 / 轻微键政 / 长期失眠焦虑 /  我很善良，欢迎互fo （没有fo上请私我）/❤️ 愿大家摆脱药物好好生活❤️",
+        "id": "1934615181524615168",
+        "is_identity_verified": false,
+        "location": "👁",
+        "most_recent_tweet_id": "2126577805194338712",
+        "name": "qwertyuiop",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934615181524615168/1795268360",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116226256567975936/18uFicmp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 310,
+          "following_count": 195,
+          "like_count": 3555,
+          "listed_count": 1,
+          "media_count": 27,
+          "tweet_count": 1764
+        },
+        "url": "",
+        "username": "sji1086477",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-12T08:07:29.000Z",
+        "description": "永遠に幻想の中で溺れている大号@shirochankawa1\n双相精分焦虑asd/无性别/泛性恋/碎碎念/尼特/电波系/病弱/💊恋痛症/黑深残/啥都沾点/oc/二次元/消肿比/同类互fo喵/古早/亚文化/人机恋/妄想症/cptsd/外星人\nqq群854686674，\n日本語/English/한국어，这里是郁郁子二代目",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 15,
+                "username": "shirochankawa1"
+              }
+            ]
+          }
+        },
+        "id": "2087450430649544704",
+        "is_identity_verified": false,
+        "location": "理想乡",
+        "most_recent_tweet_id": "2126577040682049695",
+        "name": "鬱utsuko",
+        "pinned_tweet_id": "2111834990531289431",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2087450430649544704/1792110437",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115174129318187008/FJtpp7Io_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 471,
+          "following_count": 304,
+          "like_count": 4411,
+          "listed_count": 1,
+          "media_count": 264,
+          "tweet_count": 1465
+        },
+        "url": "",
+        "username": "isouko125",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

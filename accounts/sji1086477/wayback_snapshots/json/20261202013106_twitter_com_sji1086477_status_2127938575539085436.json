@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934615181524615168",
+    "conversation_id": "2127938575539085436",
+    "created_at": "2026-12-02T01:31:06.000Z",
+    "display_text_range": [
+      0,
+      144
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T02:31:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127938575539085436"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/BeiKunKun22/st…",
+          "end": 168,
+          "expanded_url": "https://twitter.com/BeiKunKun22/status/2127581609469886580",
+          "start": 145,
+          "url": "https://t.co/y7BRCLrwmM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127938575539085436",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127581609469886580",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "到这种地步已经不是单纯恐艾了而是对患者的集体绞杀。艾滋传播途径有很多种而评论区见到患者就默认其滥交，并且即便是性传播也包含单一伴侣传播，比起恐惧HIV他们更喜欢用“有HIV＝有性经历＝道德败坏+不自爱”来发泄性羞耻和性压抑。并且即便一个人有多个性伴侣别人也毫无道理用性行为对其进行道德审判 https://t.co/y7BRCLrwmM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1899,
+        "media_key": "3_2127581599676182528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYawMUdbMAAyGGB.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1264,
+        "media_key": "3_2127581599655219200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYawMUYbUAAZsmx.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2020,
+        "media_key": "3_2127581599655190528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYawMUYa4AAUbvX.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1827,
+        "media_key": "3_2127581599638458368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYawMUUbkAA9UFN.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2127581599650951169",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYawMUXaMAEyPjC.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934615181524615168",
+        "conversation_id": "2127938575539085436",
+        "created_at": "2026-12-02T01:31:06.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T02:31:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127938575539085436"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/BeiKunKun22/st…",
+              "end": 168,
+              "expanded_url": "https://twitter.com/BeiKunKun22/status/2127581609469886580",
+              "start": 145,
+              "url": "https://t.co/y7BRCLrwmM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127938575539085436",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127581609469886580",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "到这种地步已经不是单纯恐艾了而是对患者的集体绞杀。艾滋传播途径有很多种而评论区见到患者就默认其滥交，并且即便是性传播也包含单一伴侣传播，比起恐惧HIV他们更喜欢用“有HIV＝有性经历＝道德败坏+不自爱”来发泄性羞耻和性压抑。并且即便一个人有多个性伴侣别人也毫无道理用性行为对其进行道德审判 https://t.co/y7BRCLrwmM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127581599676182528",
+            "3_2127581599655219200",
+            "3_2127581599655190528",
+            "3_2127581599638458368",
+            "3_2127581599650951169"
+          ]
+        },
+        "author_id": "1028925064601788417",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127581609469886580",
+        "created_at": "2026-12-01T01:52:38.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T02:52:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127581609469886580"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/H3srMYrUr2",
+              "end": 145,
+              "expanded_url": "https://x.com/BeiKunKun22/status/2127581609469886580/photo/1",
+              "media_key": "3_2127581599676182528",
+              "start": 122,
+              "url": "https://t.co/H3srMYrUr2"
+            },
+            {
+              "display_url": "pic.x.com/H3srMYrUr2",
+              "end": 145,
+              "expanded_url": "https://x.com/BeiKunKun22/status/2127581609469886580/photo/2",
+              "media_key": "3_2127581599655219200",
+              "start": 122,
+              "url": "https://t.co/H3srMYrUr2"
+            },
+            {
+              "display_url": "pic.x.com/H3srMYrUr2",
+              "end": 145,
+              "expanded_url": "https://x.com/BeiKunKun22/status/2127581609469886580/photo/3",
+              "media_key": "3_2127581599655190528",
+              "start": 122,
+              "url": "https://t.co/H3srMYrUr2"
+            },
+            {
+              "display_url": "pic.x.com/H3srMYrUr2",
+              "end": 145,
+              "expanded_url": "https://x.com/BeiKunKun22/status/2127581609469886580/photo/4",
+              "media_key": "3_2127581599638458368",
+              "start": 122,
+              "url": "https://t.co/H3srMYrUr2"
+            },
+            {
+              "display_url": "pic.x.com/H3srMYrUr2",
+              "end": 145,
+              "expanded_url": "https://x.com/BeiKunKun22/status/2127581609469886580/photo/5",
+              "media_key": "3_2127581599650951169",
+              "start": 122,
+              "url": "https://t.co/H3srMYrUr2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127581609469886580",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127581599676182528"
+          },
+          {
+            "media_key": "3_2127581599655219200"
+          },
+          {
+            "media_key": "3_2127581599655190528"
+          },
+          {
+            "media_key": "3_2127581599638458368"
+          },
+          {
+            "media_key": "3_2127581599650951169"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "人类完蛋了，有没有可能艾滋病首先是一种疾病，其次是一种疾病，而且最重要的是，它是一种疾病。\n你管它艾滋病是自愿约炮来的，被强奸，母婴垂直传播，医疗卫生条件差或者职业暴露感染，艾滋病都是一种疾病，疾病是人类的敌人，人类要做的是团结起来对付疾病。\n你艾滋爷爷从势不可挡到U=U几乎恢复正常人生活，按照评论区的理论，“不得病就不用研究，洁身自好就好了”，没有非艾科学家研究（不光是治疗，也包括传播路径）早他妈传的满世界都是了。洁身自好就好了，试纸也别做，相信相信的力量。\n按照“洁身自好”逻辑，得了流感也自己受着，“谁叫你爱去人多的地方玩呢”。被职场歧视了受着，“谁叫你去垃圾公司呢”。被校园霸凌了也受着，“谁叫你小时候不补充营养呢”。一切客观条件都是不存在的，只有主观上愿意不愿意，纯靠想象，相信相信的力量。\n以及最后U=U的逻辑是：只要定时定量服药，HIV携带者与正常人无异，且不说与这类人群正常生活，就算是大刀阔斧干一炮，中奖概率也远低于可测量的有意义的值。\n如果你们听过“愈合的股骨”的故事，可以反思一下在疾病面前人类到底是该相互取笑相互歧视乃至相互攻击，还是静下心来面对面做好考虑考虑怎么把这个疾病办掉。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 95,
+          "impression_count": 140492,
+          "like_count": 1065,
+          "quote_count": 17,
+          "reply_count": 66,
+          "retweet_count": 84
+        },
+        "reply_settings": "other",
+        "text": "人类完蛋了，有没有可能艾滋病首先是一种疾病，其次是一种疾病，而且最重要的是，它是一种疾病。\n你管它艾滋病是自愿约炮来的，被强奸，母婴垂直传播，医疗卫生条件差或者职业暴露感染，艾滋病都是一种疾病，疾病是人类的敌人，人类要做的是团结起来对付疾病。 https://t.co/H3srMYrUr2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T14:13:36.000Z",
+        "description": "07  / 女 /  碎碎念   /  这里是我发疯的唯一途径  / 不是健全人  / 退役oder / 反父权剥削 / 身体自主权 / 轻微键政 / 长期失眠焦虑 /  我很善良，欢迎互fo （没有fo上请私我）/❤️ 愿大家摆脱药物好好生活❤️",
+        "id": "1934615181524615168",
+        "is_identity_verified": false,
+        "location": "👁",
+        "most_recent_tweet_id": "2127938575539085436",
+        "name": "qwertyuiop",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934615181524615168/1795268360",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116226256567975936/18uFicmp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 307,
+          "following_count": 194,
+          "like_count": 3584,
+          "listed_count": 1,
+          "media_count": 28,
+          "tweet_count": 1779
+        },
+        "url": "",
+        "username": "sji1086477",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-08-13T08:43:46.000Z",
+        "description": "这里是我的QQ空间。是会频繁发自己想法的人，如有冒犯可以静音。首页置顶有我的使用指南，喜欢的记得给主播点点关注。福瑞真是太棒啦！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "furrysky.com",
+                "end": 23,
+                "expanded_url": "http://furrysky.com",
+                "start": 0,
+                "url": "https://t.co/vUXpuwTP3W"
+              }
+            ]
+          }
+        },
+        "id": "1028925064601788417",
+        "is_identity_verified": false,
+        "location": "月球，境外势力",
+        "most_recent_tweet_id": "2127783287871635768",
+        "name": "北冥饼鲲",
+        "pinned_tweet_id": "2108513030044848517",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1028925064601788417/1782901416",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087197056813142016/DUEO0x9y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5213,
+          "following_count": 1213,
+          "like_count": 14015,
+          "listed_count": 9,
+          "media_count": 1354,
+          "tweet_count": 6210
+        },
+        "url": "https://t.co/vUXpuwTP3W",
+        "username": "BeiKunKun22",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

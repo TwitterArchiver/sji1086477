@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934615181524615168",
+    "conversation_id": "2117631469283954691",
+    "created_at": "2026-11-03T17:39:59.000Z",
+    "display_text_range": [
+      13,
+      153
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T18:39:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117673154579689635"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2063684562862190592",
+          "start": 0,
+          "username": "yangtao0111"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117673154579689635",
+    "in_reply_to_user_id": "2063684562862190592",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117671223782265282",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yangtao0111 可能因为你们频率并没有同步，也许她在过程中一直忍着某些东西没有说或者发现无解所以慢慢消耗掉了感情，但是你的感情还没有被消耗掉。爱不可能持续一辈子，一直觉得人的感情之所以能维持下去是因为会不停地重新爱上对方。至于焦虑和抑郁，其实慢慢就会好，如果不严重且压力没了的话。焦虑是会诱发抑郁"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934615181524615168",
+        "conversation_id": "2117631469283954691",
+        "created_at": "2026-11-03T17:39:59.000Z",
+        "display_text_range": [
+          13,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T18:39:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117673154579689635"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2063684562862190592",
+              "start": 0,
+              "username": "yangtao0111"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117673154579689635",
+        "in_reply_to_user_id": "2063684562862190592",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117671223782265282",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yangtao0111 可能因为你们频率并没有同步，也许她在过程中一直忍着某些东西没有说或者发现无解所以慢慢消耗掉了感情，但是你的感情还没有被消耗掉。爱不可能持续一辈子，一直觉得人的感情之所以能维持下去是因为会不停地重新爱上对方。至于焦虑和抑郁，其实慢慢就会好，如果不严重且压力没了的话。焦虑是会诱发抑郁"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2063684562862190592",
+        "conversation_id": "2117631469283954691",
+        "created_at": "2026-11-03T17:32:18.000Z",
+        "display_text_range": [
+          12,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T18:32:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117671223782265282"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1934615181524615168",
+              "start": 0,
+              "username": "sji1086477"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117671223782265282",
+        "in_reply_to_user_id": "1934615181524615168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117669973632131263",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sji1086477 明明一开始或者说过程中最在意这段关系的都是对方，可是最后对方就这样分开，却变得断崖一样的“无所谓样”，究竟是现实确确实实很残忍，还是说分开才是如释重负。\n一开始最在意的是对方，最后最轻描淡写的也是对方，可能真的就是如同她所说，我当然爱过你啊，对呀，也只是爱过。可能真正的她已经留在了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T14:13:36.000Z",
+        "description": "祈川  / 07  / 女 /  碎碎念   /  这里是我发疯的唯一途径  / 不是健全人  / 退役oder / 反父权剥削 / 身体自主权 / 轻微键政 / 长期失眠焦虑 /  我很善良，欢迎互fo （没有fo上请私我）/❤️ 愿大家摆脱药物好好生活❤️",
+        "id": "1934615181524615168",
+        "is_identity_verified": false,
+        "location": "👁",
+        "most_recent_tweet_id": "2117673154579689635",
+        "name": "qwertyuiop",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934615181524615168/1757348974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116226256567975936/18uFicmp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 257,
+          "following_count": 178,
+          "like_count": 3389,
+          "listed_count": 1,
+          "media_count": 26,
+          "tweet_count": 1630
+        },
+        "url": "",
+        "username": "sji1086477",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-07T18:10:56.000Z",
+        "description": "我可能是一只病态扭曲的“正常人”\n男♂\n我只是一个可恨的逃避者，不喜欢介绍\n  \n         @yangtao1729                                                                 \n\n 永远的@XiShangguan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 62,
+                "start": 50,
+                "username": "yangtao1729"
+              },
+              {
+                "end": 145,
+                "start": 133,
+                "username": "XiShangguan"
+              }
+            ]
+          }
+        },
+        "id": "2063684562862190592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117672989093474575",
+        "name": "我与孤独常相伴",
+        "pinned_tweet_id": "2117408361251832142",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2063684562862190592/1780856531",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063686350088683520/S0ROY3nC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28,
+          "following_count": 79,
+          "like_count": 1388,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 843
+        },
+        "url": "",
+        "username": "yangtao0111",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

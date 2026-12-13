@@ -1,0 +1,187 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127790090890190848"
+      ]
+    },
+    "author_id": "1934615181524615168",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2127790119596048724",
+    "created_at": "2026-12-01T15:41:11.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T16:41:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127790119596048724"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/HXcatdX5so",
+          "end": 68,
+          "expanded_url": "https://x.com/sji1086477/status/2127790119596048724/photo/1",
+          "media_key": "3_2127790090890190848",
+          "start": 45,
+          "url": "https://t.co/HXcatdX5so"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127790119596048724",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127790090890190848"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "魔鬼辣真的，魔鬼😭😭我吃完感觉嘴被辣肿了一直在吸气半天缓解不了喝水也不行，堪比火鸡面😭😭 https://t.co/HXcatdX5so"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4000,
+        "media_key": "3_2127790090890190848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYdt0GwbIAAVjSx.jpg",
+        "width": 3000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127790090890190848"
+          ]
+        },
+        "author_id": "1934615181524615168",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2127790119596048724",
+        "created_at": "2026-12-01T15:41:11.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T16:41:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127790119596048724"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HXcatdX5so",
+              "end": 68,
+              "expanded_url": "https://x.com/sji1086477/status/2127790119596048724/photo/1",
+              "media_key": "3_2127790090890190848",
+              "start": 45,
+              "url": "https://t.co/HXcatdX5so"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127790119596048724",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127790090890190848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "魔鬼辣真的，魔鬼😭😭我吃完感觉嘴被辣肿了一直在吸气半天缓解不了喝水也不行，堪比火鸡面😭😭 https://t.co/HXcatdX5so"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T14:13:36.000Z",
+        "description": "07  / 女 /  碎碎念   /  这里是我发疯的唯一途径  / 不是健全人  / 退役oder / 反父权剥削 / 身体自主权 / 轻微键政 / 长期失眠焦虑 /  我很善良，欢迎互fo （没有fo上请私我）/❤️ 愿大家摆脱药物好好生活❤️",
+        "id": "1934615181524615168",
+        "is_identity_verified": false,
+        "location": "👁",
+        "most_recent_tweet_id": "2127790119596048724",
+        "name": "qwertyuiop",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934615181524615168/1795268360",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116226256567975936/18uFicmp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 307,
+          "following_count": 194,
+          "like_count": 3581,
+          "listed_count": 1,
+          "media_count": 28,
+          "tweet_count": 1778
+        },
+        "url": "",
+        "username": "sji1086477",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

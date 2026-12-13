@@ -1,0 +1,223 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934615181524615168",
+    "conversation_id": "2110243592757465232",
+    "created_at": "2026-10-14T15:08:48.000Z",
+    "display_text_range": [
+      10,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T16:08:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110387351813779612"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "84137423",
+          "start": 0,
+          "username": "tindagui"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110387351813779612",
+    "in_reply_to_user_id": "84137423",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110245916640997397",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tindagui 因为他们也不知道有什么禁忌🤣理论上能爽就卖🤣🤣副作用无所谓🤷"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934615181524615168",
+        "conversation_id": "2110243592757465232",
+        "created_at": "2026-10-14T15:08:48.000Z",
+        "display_text_range": [
+          10,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T16:08:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110387351813779612"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "84137423",
+              "start": 0,
+              "username": "tindagui"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110387351813779612",
+        "in_reply_to_user_id": "84137423",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110245916640997397",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tindagui 因为他们也不知道有什么禁忌🤣理论上能爽就卖🤣🤣副作用无所谓🤷"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "84137423",
+        "conversation_id": "2110243592757465232",
+        "created_at": "2026-10-14T05:46:47.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T06:46:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110245916640997397"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110245916640997397",
+        "in_reply_to_user_id": "84137423",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 68,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110243592757465232",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "甚至某些药商连使用禁忌都不舍得告诉我不知道你们这是怎么了😅"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T14:13:36.000Z",
+        "description": "祈川  / 07  / 女 /  碎碎念   /  这里是我发疯的唯一途径  / 不是健全人  / 退役oder / 反父权剥削 / 身体自主权 / 轻微键政 / 长期失眠焦虑 /  我很善良，欢迎互fo /❤️ 愿大家摆脱药物好好生活❤️",
+        "id": "1934615181524615168",
+        "is_identity_verified": false,
+        "location": "👁",
+        "most_recent_tweet_id": "2110387351813779612",
+        "name": "qwertyuiop",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934615181524615168/1757348974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041271972093661184/_tZ4Ye3M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 237,
+          "following_count": 160,
+          "like_count": 3247,
+          "listed_count": 1,
+          "media_count": 24,
+          "tweet_count": 1551
+        },
+        "url": "",
+        "username": "sji1086477",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-10-21T19:07:43.000Z",
+        "description": "都会回fo的\n喜欢塔菲自行避雷~",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tindagui",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tindagui",
+                "start": 0,
+                "url": "https://t.co/NeSwQIgt5a"
+              }
+            ]
+          }
+        },
+        "id": "84137423",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110326170554421652",
+        "name": "我的悲傷是水做的",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093425014204956672/xEIa6vLz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35,
+          "following_count": 90,
+          "like_count": 40,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 125
+        },
+        "url": "https://t.co/NeSwQIgt5a",
+        "username": "tindagui",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

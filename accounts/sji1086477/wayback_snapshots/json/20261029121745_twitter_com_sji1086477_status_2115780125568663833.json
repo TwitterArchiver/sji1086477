@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934615181524615168",
+    "conversation_id": "2115777955112915319",
+    "created_at": "2026-10-29T12:17:45.000Z",
+    "display_text_range": [
+      17,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T13:17:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115780125568663833"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2038683948985810944",
+          "start": 0,
+          "username": "ln6943369764820"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115780125568663833",
+    "in_reply_to_user_id": "2038683948985810944",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115779656028921876",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ln6943369764820 🥹好，谢谢你"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934615181524615168",
+        "conversation_id": "2115777955112915319",
+        "created_at": "2026-10-29T12:17:45.000Z",
+        "display_text_range": [
+          17,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T13:17:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115780125568663833"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2038683948985810944",
+              "start": 0,
+              "username": "ln6943369764820"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115780125568663833",
+        "in_reply_to_user_id": "2038683948985810944",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115779656028921876",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ln6943369764820 🥹好，谢谢你"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2038683948985810944",
+        "conversation_id": "2115777955112915319",
+        "created_at": "2026-10-29T12:15:53.000Z",
+        "display_text_range": [
+          12,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T13:15:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115779656028921876"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1934615181524615168",
+              "start": 0,
+              "username": "sji1086477"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115779656028921876",
+        "in_reply_to_user_id": "1934615181524615168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115777955112915319",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sji1086477 🥹🥹🥹真好呀，你要加油哦！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T14:13:36.000Z",
+        "description": "祈川  / 07  / 女 /  碎碎念   /  这里是我发疯的唯一途径  / 不是健全人  / 退役oder / 反父权剥削 / 身体自主权 / 轻微键政 / 长期失眠焦虑 /  我很善良，欢迎互fo （没有fo上请私我）/❤️ 愿大家摆脱药物好好生活❤️",
+        "id": "1934615181524615168",
+        "is_identity_verified": false,
+        "location": "👁",
+        "most_recent_tweet_id": "2115780125568663833",
+        "name": "qwertyuiop",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934615181524615168/1757348974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041271972093661184/_tZ4Ye3M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 254,
+          "following_count": 176,
+          "like_count": 3336,
+          "listed_count": 1,
+          "media_count": 25,
+          "tweet_count": 1596
+        },
+        "url": "",
+        "username": "sji1086477",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-30T18:25:37.000Z",
+        "description": "社畜。推止于推除非能王者带飞",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/omajubuxo01/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/omajubuxo01/pub",
+                "start": 0,
+                "url": "https://t.co/zICus9d75x"
+              }
+            ]
+          }
+        },
+        "id": "2038683948985810944",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115779761595432990",
+        "name": "泛滥",
+        "pinned_tweet_id": "2109642743223886145",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2038683948985810944/1774930465",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102752071468679168/QVnAwMDp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 80,
+          "following_count": 55,
+          "like_count": 1759,
+          "listed_count": 0,
+          "media_count": 52,
+          "tweet_count": 546
+        },
+        "url": "https://t.co/zICus9d75x",
+        "username": "ln6943369764820",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

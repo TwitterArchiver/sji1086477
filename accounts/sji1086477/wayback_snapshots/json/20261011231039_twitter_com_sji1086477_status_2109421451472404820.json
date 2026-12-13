@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934615181524615168",
+    "conversation_id": "2109233963625550135",
+    "created_at": "2026-10-11T23:10:39.000Z",
+    "display_text_range": [
+      14,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T00:10:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109421451472404820"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1677732423667445760",
+          "start": 0,
+          "username": "wuerbangbang"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109421451472404820",
+    "in_reply_to_user_id": "1677732423667445760",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109233963625550135",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wuerbangbang 说明老中就是一个充满歧视和偏见的落后国家，因为疾病无法献血是个人身体原因而不是某个人的性取向"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2109232578079137792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUV_2sUWoAAytpa.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2109233902556516352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUWBDyYXkAARkWX.jpg",
+        "width": 900
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934615181524615168",
+        "conversation_id": "2109233963625550135",
+        "created_at": "2026-10-11T23:10:39.000Z",
+        "display_text_range": [
+          14,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T00:10:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109421451472404820"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1677732423667445760",
+              "start": 0,
+              "username": "wuerbangbang"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109421451472404820",
+        "in_reply_to_user_id": "1677732423667445760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109233963625550135",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wuerbangbang 说明老中就是一个充满歧视和偏见的落后国家，因为疾病无法献血是个人身体原因而不是某个人的性取向"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109232578079137792",
+            "3_2109233902556516352"
+          ]
+        },
+        "author_id": "1677732423667445760",
+        "conversation_id": "2109233963625550135",
+        "created_at": "2026-10-11T10:45:39.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T11:43:47.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109233495495397868",
+          "2109233847011361083",
+          "2109233963625550135"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VOT8GGQwxy",
+              "end": 92,
+              "expanded_url": "https://x.com/wuerbangbang/status/2109233963625550135/photo/1",
+              "media_key": "3_2109232578079137792",
+              "start": 69,
+              "url": "https://t.co/VOT8GGQwxy"
+            },
+            {
+              "display_url": "pic.x.com/VOT8GGQwxy",
+              "end": 92,
+              "expanded_url": "https://x.com/wuerbangbang/status/2109233963625550135/photo/1",
+              "media_key": "3_2109233902556516352",
+              "start": 69,
+              "url": "https://t.co/VOT8GGQwxy"
+            },
+            {
+              "display_url": "x.com/jasonalone99/s…",
+              "end": 116,
+              "expanded_url": "https://twitter.com/jasonalone99/status/2109178687018942882",
+              "start": 93,
+              "url": "https://t.co/t2mNBEYKR0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109233963625550135",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109232578079137792"
+          },
+          {
+            "media_key": "3_2109233902556516352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 225,
+          "impression_count": 215697,
+          "like_count": 1337,
+          "quote_count": 23,
+          "reply_count": 66,
+          "retweet_count": 90
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109178687018942882",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "补充一条：在中国，有过性行为的同性恋与双性恋不得捐献器官，是与药物滥用与静脉注射毒品并列在一起的（它甚至不跟你废话有没有做好防护措施）。 https://t.co/VOT8GGQwxy https://t.co/t2mNBEYKR0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-16T14:13:36.000Z",
+        "description": "祈川  / 07  / 女 /  碎碎念   /  这里是我发疯的唯一途径  / 不是健全人  / 退役oder / 反父权剥削 / 身体自主权 / 轻微键政 / 长期失眠焦虑 /  我很善良，欢迎互fo /❤️ 愿大家摆脱药物好好生活❤️",
+        "id": "1934615181524615168",
+        "is_identity_verified": false,
+        "location": "👁",
+        "most_recent_tweet_id": "2109421451472404820",
+        "name": "qwertyuiop",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934615181524615168/1757348974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041271972093661184/_tZ4Ye3M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 231,
+          "following_count": 157,
+          "like_count": 3214,
+          "listed_count": 1,
+          "media_count": 25,
+          "tweet_count": 1524
+        },
+        "url": "",
+        "username": "sji1086477",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-08T17:32:43.000Z",
+        "description": "北大中文本硕，苗族，民俗学博士，国博前馆员。文史艺术、书画篆刻、三俗烂梗、旅游爱好者。对世界有旺盛的探索欲，想多认识有趣的人🤒PhDing of folklore, graduated from @PKU1898, Miao,  lover of history, heritage, art & tour🪭🐾🏺",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 106,
+                "start": 98,
+                "username": "PKU1898"
+              }
+            ]
+          }
+        },
+        "id": "1677732423667445760",
+        "is_identity_verified": false,
+        "location": "跳回三界内，待在五行中。",
+        "most_recent_tweet_id": "2109377970452484514",
+        "name": "吴二棒",
+        "pinned_tweet_id": "2081742878100140191",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1677732423667445760/1761447059",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2010919161988595713/rE9mkr0o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13266,
+          "following_count": 845,
+          "like_count": 28481,
+          "listed_count": 63,
+          "media_count": 3688,
+          "tweet_count": 12380
+        },
+        "url": "",
+        "username": "wuerbangbang",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
